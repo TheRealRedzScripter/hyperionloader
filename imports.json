@@ -1,0 +1,32 @@
+{
+  "encoded_token": "MTQ4NDU5NjM0NDQwMzM5NDU5MA.Gv56-1.PA0B2Xzjzk12QAp5IxngKqzjxMIbmq0Bfvlduk",
+  "python_modules": [
+    "message_env",
+    "moderation",
+    "ticket_system",
+    "server_backup",
+    "voice_stats",
+    "level_system",
+    "utils_embed",
+    "discussion",
+    "statut",
+    "command_build_test",
+    "note",
+    "join",
+    "logs_avanced",
+    "economy",
+    "music"
+  ],
+  "javascript_modules": [
+    "analytics",
+    "advanced_logging"
+  ],
+  "database": {
+    "stats_file": "data/stats.json",
+    "tickets_file": "data/tickets.json",
+    "backups_folder": "data/backups",
+    "levels_file": "data/levels.json",
+    "level_roles_file": "data/level_roles.json"
+  },
+  "disabled_modules": []
+}

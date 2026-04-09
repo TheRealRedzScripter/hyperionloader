@@ -1,0 +1,13 @@
+{
+  "name": "discord-bot-modules",
+  "version": "1.0.0",
+  "description": "Modules JavaScript pour bot Discord multilingue",
+  "main": "modules/analytics.js",
+  "scripts": {
+    "test": "node modules/analytics.js '{\"action\":\"test\"}'"
+  },
+  "keywords": ["discord", "bot", "analytics"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
